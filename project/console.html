@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom's Taxonomy - Educational Framework</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #e8f5e8, #f4f4f4);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #4CAF50, #66BB6A);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0 0;
+        }
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #4CAF50;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        section {
+            margin: 30px 0;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 30px;
+            transition: transform 0.3s;
+        }
+        section:hover {
+            transform: translateY(-5px);
+        }
+        h2 {
+            color: #4CAF50;
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            color: #388E3C;
+            margin-top: 30px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .level-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .level-item {
+            text-align: center;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            background: #f9f9f9;
+            margin: 10px 0;
+            padding: 15px;
+            border-left: 5px solid #4CAF50;
+            border-radius: 4px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .level-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bloom's Taxonomy: A Framework for Learning</h1>
+        <p>Explore the levels of cognitive learning developed by Benjamin Bloom and his colleagues.</p>
+    </header>
+
+    <nav>
+        <a href="#introduction">Introduction</a>
+        <a href="#levels">Taxonomy Levels</a>
+        <a href="#examples">Examples</a>
+        <a href="#resources">Resources</a>
+    </nav>
+
+    <div class="container">
+        <section id="introduction">
+            <h2>Introduction to Bloom's Taxonomy</h2>
+            <p>Bloom's Taxonomy is a hierarchical model used to classify educational learning objectives into levels of complexity and specificity. Originally developed in 1956 by Benjamin Bloom, it has been revised over time to reflect modern educational needs. The taxonomy helps educators design lessons that promote higher-order thinking skills.</p>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bloom's Taxonomy Pyramid Diagram">
+            <p>The pyramid structure illustrates the progression from basic recall to advanced creation.</p>
+        </section>
+
+        <section id="levels">
+            <h2>The Six Levels of Bloom's Taxonomy</h2>
+            <p>Here are the revised levels (from Anderson and Krathwohl, 2001), each with a description and graphical representation.</p>
+            <div class="level-grid">
+                <div class="level-item">
+                    <h3>1. Remembering</h3>
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Illustration of Remembering Level - Brain recalling information">
+                    <p>Retrieving, recognizing, and recalling relevant knowledge from long-term memory. This is the foundational level.</p>
+                </div>
+                <div class="level-item">
+                    <h3>2. Understanding</h3>
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Illustration of Understanding Level - Lightbulb moment">
+                    <p>Constructing meaning from oral, written, and graphic messages through interpreting, exemplifying, classifying, summarizing, inferring, comparing, and explaining.</p>
+                </div>
+                <div class="level-item">
+                    <h3>3. Applying</h3>
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Illustration of Applying Level - Hands-on application">
+                    <p>Carrying out or using a procedure through executing or implementing. It involves applying knowledge in new situations.</p>
+                </div>
+                <div class="level-item">
+                    <h3>4. Analyzing</h3>
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Illustration of Analyzing Level - Puzzle pieces">
+                    <p>Breaking material into constituent parts, determining how the parts relate, or how they interrelate to an overall structure or purpose.</p>
+                </div>
+                <div class="level-item">
+                    <h3>5. Evaluating</h3>
+                    <img src="https://images.unsplash.com/photo-1553729784-e91953dec042?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Illustration of Evaluating Level - Scales of justice">
+                    <p>Making judgments based on criteria and standards through checking and critiquing. This level involves assessing value or quality.</p>
+                </div>
+                <div class="level-item">
+                    <h3>6. Creating</h3>
+                    <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Illustration of Creating Level - Building blocks">
+                    <p>Putting elements together to form a coherent or functional whole; reorganizing elements into a new pattern or structure.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="examples">
+            <h2>Examples in Education</h2>
+            <p>Here's how Bloom's Taxonomy can be applied in a history class:</p>
+            <ul>
+                <li><strong>Remembering:</strong> List the key events of World War II.</li>
+                <li><strong>Understanding:</strong> Explain why the war started.</li>
+                <li><strong>Applying:</strong> Predict outcomes if a different strategy was used.</li>
+                <li><strong>Analyzing:</strong> Compare causes of the war in Europe vs. Asia.</li>
+                <li><strong>Evaluating:</strong> Judge the effectiveness of a peace treaty.</li>
+                <li><strong>Creating:</strong> Design a new monument commemorating the war.</li>
+            </ul>
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Students applying Bloom's Taxonomy in a classroom">
+        </section>
+
+        <section id="resources">
+            <h2>Additional Resources</h2>
+            <p>For more information:</p>
+            <ul>
+                <li><a href="https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/">Vanderbilt University Center for Teaching</a></li>
+                <li><a href="https://www.bloomstaxonomy.org/">Official Bloom's Taxonomy Website</a></li>
+                <li>Books: "A Taxonomy for Learning, Teaching, and Assessing" by Lorin W. Anderson.</li>
+            </ul>
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Stack of educational books and resources">
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 
+                   By Rashida hasnain
+        </p>
+    </footer>
+
+</body>
+</html>
